@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "title": "Puricellis Restaurant",
+    "description": "Mobile application to manage tasks across different user roles, and for customers to request a table, place orders, or make reservations.",
+    "image": "/puricellis.jpg",
+    "link": "https://github.com/Santy-M1502/Puricellis-2025",
+    "type": "Mobile App",
+    "technologies": ["Ionic", "Angular", "Capacitor", "Supabase"],
+    "architecture": "MVC",
+    "status": "Completed"
+  },
+  {
+    "id": 2,
+    "title": "Noche Polar Frontend",
+    "description": "Inspired by a Twitter-like style, with the ability to create, edit, and delete posts, interact with other users' content, and more.",
+    "image": "/frNochePolar.png",
+    "link": "https://front-noche-polar.vercel.app",
+    "type": "Web App",
+    "technologies": ["Angular", "TypeScript", "CSS"],
+    "architecture": "SPA",
+    "status": "Completed"
+  },
+  {
+    "id": 3,
+    "title": "Noche Polar Backend",
+    "description": "Backend responsible for handling data retrieval and management from the database for its corresponding frontend.",
+    "image": "/baNochePolar.png",
+    "link": "https://github.com/Santy-M1502/BackNochePolar",
+    "type": "REST API",
+    "technologies": ["Node.js", "Express", "MongoDB"],
+    "architecture": "REST",
+    "status": "Completed"
+  },
+  {
+    "id": 4,
+    "title": "FuerzaMax Frontend",
+    "description": "Website with games, a forum, and a scoring system inspired by the Pokémon series.",
+    "image": "/fuerzaMax.png",
+    "link": "https://front-gym-app.vercel.app",
+    "type": "Web App",
+    "technologies": ["Angular", "TypeScript", "Tailwind"],
+    "architecture": "SPA",
+    "status": "Completed"
+  },
+  {
+    "id": 5,
+    "title": "Pikachu Games",
+    "description": "Website featuring games, a forum, and a scoring system inspired by the Pokémon series.",
+    "image": "/pikaGames.png",
+    "link": "https://pikachu-game-eta.vercel.app",
+    "type": "Web App",
+    "technologies": ["HTML", "CSS", "JavaScript"],
+    "architecture": "Static",
+    "status": "Completed"
+  },
+  {
+    "id": 6,
+    "title": "Nivel Seleccion",
+    "description": "Simple HTML and CSS page presenting historical information about the Argentine national team.",
+    "image": "/seleccion.png",
+    "link": "https://sage-semifreddo-24b6f0.netlify.app/home",
+    "type": "Landing Page",
+    "technologies": ["HTML", "CSS"],
+    "architecture": "Static",
+    "status": "Completed"
+  },
+  {
+    "id": 7,
+    "title": "CatSpace",
+    "description": "Simple 2D game developed using PyGame.",
+    "image": "/catSpace.png",
+    "link": "https://github.com/Santy-M1502/CatSpace",
+    "type": "Game",
+    "technologies": ["Python", "PyGame"],
+    "architecture": "Monolithic",
+    "status": "Completed"
+  }
+]

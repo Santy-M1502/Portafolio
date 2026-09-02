@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "role": "Desarrollador fullstack",
+    "company": "Freelance",
+    "period": "2025 - Presente",
+    "description": "Desarrollo de APIs RESTful y paginas web para locales.",
+    "technologies": ["Java", "Spring Boot", "Tauri", "Angular", "Tailwind", "Typescript", "Astro" ]
+  },
+  {
+    "id": 2,
+    "role": "Cajero de Cafeteria",
+    "company": "Storybrooke",
+    "period": "2025 - Presente",
+    "description": "Manejo de caja y control de facturas del local.",
+    "technologies": ["Caja", "Cafetera", "Bandeja"]
+  }
+]
