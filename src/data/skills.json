@@ -21,7 +21,8 @@
   { "name": "Vercel", "percent": 85, "category": "tools", "icon": "https://cdn.simpleicons.org/vercel/ffffff" },
   { "name": "VS Code", "percent": 90, "category": "tools", "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" },
   { "name": "NetBeans", "percent": 80, "category": "tools", "icon": "https://cdn.simpleicons.org/apachenetbeanside/1B6AC6" },
-  { "name": "Ionic", "percent": 65, "category": "other", "icon": "https://cdn.simpleicons.org/ionic/3880FF" },
-  { "name": "Capacitor", "percent": 65, "category": "other", "icon": "https://cdn.simpleicons.org/capacitor/119EFF" },
-  { "name": "Electron", "percent": 65, "category": "other", "icon": "https://cdn.simpleicons.org/electron/47848F" }
+  { "name": "Ionic", "percent": 75, "category": "other", "icon": "https://cdn.simpleicons.org/ionic/3880FF" },
+  { "name": "Capacitor", "percent": 80, "category": "other", "icon": "https://cdn.simpleicons.org/capacitor/119EFF" },
+  { "name": "Electron", "percent": 65, "category": "other", "icon": "https://cdn.simpleicons.org/electron/47848F" },
+  { "name": "React", "percent": 70, "category": "frontend", "icon": "https://cdn.simpleicons.org/electron/4784AF" }
 ]
