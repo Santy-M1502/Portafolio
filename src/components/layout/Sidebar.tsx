@@ -160,7 +160,7 @@ export const Sidebar: React.FC = () => {
           border: '1px solid var(--border-color)',
           marginBottom: 'var(--space-4)'
         }}>
-          https://santy.dev/api/v1
+          https://portafoliosanty.vercel.app
         </div>
         
         <div style={{ display: 'flex', gap: 'var(--space-2)', color: 'var(--text-secondary)', fontSize: '0.8rem' }}>
